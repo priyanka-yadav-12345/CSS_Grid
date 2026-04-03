@@ -1,0 +1,32 @@
+body{
+    font-family:Arial, Helvetica, sans-serif;
+}
+.container{
+    background:#eee;
+    width:700px;
+    margin:50px 0 0 50px;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    grid-template-rows:100px 100px 100px;
+    /*grid-row-gap:15px;
+    grid-column-gap:50px;*/
+    grid-gap:25px 50px;
+}
+.items1{
+    background:orangered;
+}
+.items2{
+    background:yellowgreen;
+}
+.items3{
+    background:slateblue;
+}
+.items4{
+    background:hotpink;
+}
+.items5{
+    background:royalblue;
+}
+.items6{
+    background:goldenrod;
+}
